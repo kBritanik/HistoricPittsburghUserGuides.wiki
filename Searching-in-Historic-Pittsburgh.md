@@ -5,6 +5,8 @@ If you are looking for an exact phrase,
 
 When you use this search box it is searching all fields in Historic Pittsburgh, such as titles, dates, finding aids and any full-text searchable documents. 
 
+![](https://raw.githubusercontent.com/kBritanik/HistoricPittsburghUserGuides/master/SearchingInHP.gif)
+
 # Advanced Searching 
 
 # Searching Within a Collection

@@ -12,6 +12,16 @@ When you use this search box it is searching all fields in Historic Pittsburgh, 
 
 **Tip\:** The **\*** character acts as a wild card, meaning that it will match everything. If you want to see every single object that's in Historic Pittsburgh, you can just type **\*** into the main search box and press **Search**. 
 
+# What is being searched in a basic search? 
+
+When you type search terms into the search box at the top of the page, all searchable fields in Historic Pittsburgh. This include descriptive information, such as title, date, location, and description. If the object had typed text, like a book, newspaper, or magazine, it is also full-text searchable, meaning you will see results for all of the 
+
+Learn more about full text searching. 
+
+If an item has 
+
+
+
 # Narrowing Search Results 
 
 # Advanced Searching 

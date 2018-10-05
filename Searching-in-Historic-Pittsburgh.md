@@ -10,7 +10,27 @@ When you use this search box it is searching all fields in Historic Pittsburgh, 
  
 ![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/ExactSearch.JPG?raw=true)
 
+**Tip\:** The **\*** character acts as a wild card, meaning that it will match everything. If you want to see every single object that's in Historic Pittsburgh, you can just type **\*** into the main search box and press **Search**. 
+
+# Narrowing Search Results 
+
 # Advanced Searching 
+
+If you have something specific you are looking for an advanced search might be the easiest way to find it. By clicking on the "Advanced Search" button next to the main search box on the top banner, you will be brought to 
+
+Here is a list of fields that you can use in an advanced search: 
+
+| Field|      Description|  
+|----------|-------------|
+| Title |A basic description of the item.  |
+| Subject |Controlled vocabulary describing the item |
+| Description |A more detailed description of what the items is. |
+| Creator |The person or agency who made the original object.  |
+|Location|The geographic region of This could vary greatly by the type of object, it could be places such as county, city, or neighborhood. |
+|Identifier|A unique set of numbers or numbers and letters used to identify the digital item. |
+|Contributor|Historic Pittsburgh Partner that contributed the digital object. |
+
+I want to see photographs of the East Liberty Neighborhood from the 1920s. 
 
 # Searching Within a Collection
 

@@ -22,7 +22,7 @@ If you would like to remove a search filter, scroll to the top of the page and p
 
 ![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/CityDirectories3.JPG?raw=true)
 
-In the above example, clicking on the **(x) ** next to Pittsburgh, Pa. would show all directories between 1920 and 1925 that contain the word Rogers. If you would like to look for a name besides Rogers, use the search bar on the left of the page. 
+In the above example, clicking on the **(x)** next to Pittsburgh, Pa. would show all directories between 1920 and 1925 that contain the word Rogers. If you would like to look for a name besides Rogers, use the search bar on the left of the page. 
 
 **Tip:** There are two search bars on the page. The one of the left side will only search city directories, while the one at the top of the page on the right will search **ALL** of Historic Pittsburgh. 
 
@@ -31,9 +31,16 @@ Because city directories were intended to be reference books, they all have list
 
 Here is what you'll see when you click on the image of the directory to look at the pages: 
 
+![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/CityDirectories4.JPG?raw=true)
 
-the Below is a demonstration of putting these steps together. 
-
+|Symbol|Function|
+|:-:|---|
+|![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/Balloon.png?raw=true)   |Shows where there is matching text for your search term in the book. If you move your mouse over a marker, it will show you a preview of the matching text on the page.|
+| ![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/ZoomInOut.png?raw=true)  |Zoom in and out of the pages in the book.|
+|![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/PageNav.png?raw=true)   |Navigate forward and backwards through the pages.|
+|![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/OCRText.png?raw=true)|Shows what searchable text is on the page.|
+|![](https://raw.githubusercontent.com/kBritanik/HistoricPittsburghUserGuides/master/Info.png)||
+Here is a demonstration of 
 
 ## Benefits of Browsing
 City Directories and other books in Historic Pittsburgh rely on Optical Character Recognition (OCR) to make the printed text searchable on the website. While this technology makes accessing information in digitized books much easier, there are limitations and the results are not always perfect. By manually browsing a book in addition to using search terms, you are more likely to find what you are looking for. 

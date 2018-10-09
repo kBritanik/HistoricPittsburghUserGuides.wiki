@@ -14,5 +14,6 @@ Because City Directories were intended to be reference books, they all have list
 
 You find need to find the place and year you are looking for. Let's say you know your ancestor Frank Rogers lived in Pittsburgh from 1925 to 1930. You can narrow your search results using the filters on the left side of the page. First, scroll down to Location and Select Pittsburgh (Pa). Then use the date filter to only show directories for the years 1925 to 1930. Open each book and then use the bottom slider bar and the right and left page turn buttons to go to the page that has all the entries for Rogers. Below is a demonstration of putting these steps together. 
 
+
 ## Benefits of Browsing
 City Directories and other books in Historic Pittsburgh rely on Optical Character Recognition (OCR) to make the printed text searchable on the website. While this technology makes accessing information in digitized books much easier, there are limitations and the results are not always perfect. By manually browsing a book in addition to using search terms, you are more likely to find what you are looking for. 

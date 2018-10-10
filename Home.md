@@ -7,6 +7,6 @@ Topics covered:
 
 * [Searching Newspapers and Serials](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Searching-Newspapers-and-Serials)  - In progress. 
 
-*[Using City Directories in Historic Pittsburgh](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh)  - In progress. 
+* [Using City Directories in Historic Pittsburgh](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh)  - In progress. 
 
-*[Using Facets to Narrow Results](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-Facets-to-Narrow-Results)  - In progress. 
+* [Using Facets to Narrow Results](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-Facets-to-Narrow-Results)  - In progress. 

@@ -1,13 +1,15 @@
-[Searching](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh/#searching) and [browsing](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh/#Browsing) the [Historic Pittsburgh City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) are two ways to find information within the directories. By using a combination of these techniques, you should be able to effectively search all of the city directories in this collection.
+[Searching](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh/#searching) and [browsing](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh#browsing) the [Historic Pittsburgh City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) are two different ways to explore the collection and find information within the directories. Below are detailed instructions and some helpful tips that will help you effectively search the city directories available through Historic Pittsburgh. 
 
 # Searching
 First, go to the [City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) by clicking on [this link](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) or from the Historic Pittsburgh landing page move your mouse over the **Highlights** tile and click **City Directories** as shown below.
 
-Scroll down to the Search bar on the left side of the page and type in your search terms. Your search terms can be any words such as your ancestor's last names, street names, addresses, or business names. In general, it is best to start with broad search terms using a single word and then narrow your search results to easily find what you are looking for. 
+Next, scroll down to the Search bar on the left side of the page and type in your search terms. Your search terms can be any words such as your ancestor's last names, street names, addresses, or business names. In general, it is best to start with broad search terms using a single word and then narrow your search results to easily find what you are looking for. 
 
 **Tip:** There are two search bars on the page. The one of the left side will only search city directories, while the one at the top of the page on the right will search **ALL** of Historic Pittsburgh. 
 
 **Tip:** If you are getting too many results, you can search exact phrases by typing your search terms in quotation marks. So if you are looking for a specific address try a variety of search terms, such as **123 Butler** and **"123 Butler"** in the search box. Since the directories rarely list first and then last name together a search for **"John Smith"** will probably not give a lot of results. Try just typing in **Smith** instead. 
+
+Here is a demonstration on basic searching within the collection: 
 
 <kbd>![](https://raw.githubusercontent.com/kBritanik/HistoricPittsburghUserGuides/master/CityDirectories1.gif)</kbd>
 
@@ -16,7 +18,7 @@ After you type in your search terms you will only see directories that contain t
 
 You can now use the filters on the left side of the page to narrow down the results to the directory that you need. The two most useful filters for using city directories are **Location** and **Date**. 
 
-Here is a demonstration of using both of them to find a city directory for Pittsburgh between 1920 and 1925. 
+Here is a demonstration of using the Date and Location filter to find city directories for Pittsburgh between 1920 and 1925: 
 
 <kbd>![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/CityDirectories2.gif?raw=true)</kbd>
 
@@ -58,4 +60,4 @@ Here is a demonstration of browsing through the 1920 Pittsburgh Directory to loo
 
 
 ## Benefits of Browsing
-City Directories and other books in Historic Pittsburgh rely on Optical Character Recognition (OCR) to make the printed text searchable on the website. While this technology makes accessing information in digitized books much easier, there are limitations and the results are not always perfect. By manually browsing a book in addition to using search terms, you are more likely to find what you are looking for. 
+City Directories and other books in Historic Pittsburgh rely on [Optical Character Recognition (OCR)](https://en.wikipedia.org/wiki/Optical_character_recognition) to make the printed text searchable on the website. While this technology makes accessing information in digitized books much easier, there are limitations and the results are not always perfect. By manually browsing a book in addition to using search terms, you are more likely to find what you are looking for. 

@@ -1,4 +1,4 @@
-[Searching](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh/#searching) and [browsing](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh#browsing) the [Historic Pittsburgh City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) are two different ways to explore the collection and find information within the directories. Below are detailed instructions and some helpful tips that will help you effectively search the city directories available through Historic Pittsburgh. 
+[Searching](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh/#searching) and [browsing](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh#browsing) the [Historic Pittsburgh City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) are two different ways to explore the collection and find information within the directories. Below are detailed instructions and some helpful tips that will guide you through searching the city directories available through Historic Pittsburgh. 
 
 # Searching
 First, go to the [City Directory Collection](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) by clicking on [this link](https://historicpittsburgh.org/collection/historic-pittsburgh-city-directories) or from the Historic Pittsburgh landing page move your mouse over the **Highlights** tile and click **City Directories** as shown below.
@@ -28,7 +28,7 @@ If you would like to remove a search filter, scroll to the top of the page and p
 
 <kbd>![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/CityDirectories3.JPG?raw=true)</kbd>
 
-In the above example, clicking on the **(x)** next to Pittsburgh, Pa. would show all directories between 1920 and 1925 that contain the word, Rogers. If you would like to look for a name besides Rogers, use the search bar on the left of the page. 
+In the above example, clicking on the **(x)** next to Pittsburgh, Pa. would show all directories between 1920 and 1925 that contain the word, Rogers. If you would like to look for a name besides Rogers, use the search bar on the left side of the page. 
 
 
 **Tip:** You do not have to conduct a search to look inside the city directories. From the main collection page, scroll down to the filters on the left side of the page to select time dates and places you are interested in to find only relevant directories following the same steps as demonstrated above. 

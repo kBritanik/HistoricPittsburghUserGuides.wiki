@@ -32,18 +32,18 @@ You can now use the filters on the left side of the page to narrow down the resu
 
 | Field|      Description|  
 |----------|-------------|
-| Date|	A date associated with the creation of the original object. |
-| Type of object |a basic description of the type of original object |
-| Type of resource |a general classification of the original object, such as text, still image, and sound recording|
-| Collection | the name of the digital collection that the object is associated with (Note: Not all objects are a part of a digital collection.)|
-| Source | the name of the archival collection that the original object is associated with. Note: note all digital objects will have a source |
-| Creator | The person or agency who made the original object. |
-| Series | |
-| Subject |Controlled vocabulary describing the item|
-| Contributor | Historic Pittsburgh Partner that contributed the digital object.|
-| Location | The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood.|
+| **Date**|	A date associated with the creation of the original object. |
+| **Type of object** |a basic description of the type of original object |
+| **Type of resource** |a general classification of the original object, such as text, still image, and sound recording|
+| **Collection** | the name of the digital collection that the object is associated with (Note: Not all objects are a part of a digital collection.)|
+| **Source** | the name of the archival collection that the original object is associated with. Note: note all digital objects will have a source |
+| **Creator** | The person or agency who made the original object. |
+| **Series** | |
+| **Subject** |Controlled vocabulary describing the item|
+| **Contributor** | Historic Pittsburgh Partner that contributed the digital object.|
+| **Location** | The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood.|
 
-| Field|      Description|  
+| Field    |      Description|  
 |----------|-------------|
 | Title |A basic description of the item.  |
 | Subject |Controlled vocabulary describing the item |

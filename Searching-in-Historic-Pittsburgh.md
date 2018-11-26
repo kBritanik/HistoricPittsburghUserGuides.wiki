@@ -14,7 +14,7 @@ Here is a demonstration of searching for items related to trolleys:
 
 # What is being searched in a basic search? 
 
-When you type search terms into the search box at the top of the page, all searchable fields in Historic Pittsburgh. This include descriptive information, such as title, date, location, and description. 
+When you type search terms into the search box at the top of the page, Historic Pittsburgh is checking all searchable fields for a match. This include descriptive information, such as title, date, location, and description. 
 
 If the object has typed text, like a book, newspaper, or magazine, it is also full-text searchable, meaning you will see results for all of the words in the document that are identified using Optical Character Recognition (OCR). This is only limited to typed text, handwritten documents cannot be automatically searched. 
 
@@ -30,28 +30,19 @@ Tip: When all objects in your search have the same value in a field, you will no
 
 You can now use the filters on the left side of the page to narrow down the results to the directory that you need. The two most useful filters for using city directories are Location and Date.
 
-| Field|      Description|  
-|----------|-------------|
-| **Date**|	A date associated with the creation of the original object. |
-| **Type of object** |a basic description of the type of original object |
-| **Type of resource** |a general classification of the original object, such as text, still image, and sound recording|
-| **Collection** | the name of the digital collection that the object is associated with (Note: Not all objects are a part of a digital collection.)|
-| **Source** | the name of the archival collection that the original object is associated with. Note: note all digital objects will have a source |
-| **Creator** | The person or agency who made the original object. |
-| **Series** | |
-| **Subject** |Controlled vocabulary describing the item|
-| **Contributor** | Historic Pittsburgh Partner that contributed the digital object.|
-| **Location** | The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood.|
+| Field|Description|Examples| 
+|---------------|-------------|-------------|
+| **Date**|	A date associated with the creation of the original object. |1925, January 18, 1954, ca. 1890-1910|
+| **Type of object** |a basic description of the type of original object |Image, Book, Manuscript, Finding Aid|
+| **Type of resource** |a more general classification of the original object|Text, Still Image, and Sound recording, Cartographic|
+| **Collection** | the name of the digital collection that the object is associated with (Note: Not all objects are a part of a digital collection.)|Pittsburgh City Photographer Collection, Northland Historical Image Collection, Historic Pittsburgh Book Collection|
+| **Source** | the name of the physical archival collection that the original object is associated with. Note: note all digital objects will have a source |Henry Clay Frick Business Records, Pittsburgh & Lake Erie Railroad Company Photographs, 1886-1972, Pittsburgh Public Schools Photographs, 1880-1982, MSP 117, Library and Archives Division, Senator John Heinz History Center |
+| **Creator** | The person or agency who made the original object. |Monongahela Railway Company, Harris, Charles Teenie, G. M. Hopkins & Co.|
+| **Series** |If the object is a serial publication, the series will list the title of the overall serial record |Squirrel Hill News, Pittsburgh Chapter bulletin, Pittsburg daily dispatch|
+| **Subject** |Controlled vocabulary describing the item|Design and construction., Streets, Blue collar workers|
+| **Contributor** | Historic Pittsburgh Partner that contributed the digital object.|Detre Library & Archives, Heinz History Center, University of Pittsburgh, Chatham University|
+| **Location** | The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood.|Pennsylvania, Town of McCandless, Hill District|
 
-| Field    |      Description|  
-|----------|-------------|
-| Title |A basic description of the item.  |
-| Subject |Controlled vocabulary describing the item |
-| Description |A more detailed description of what the items is. |
-| Creator |The person or agency who made the original object.  |
-|Location|The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood. |
-|Identifier|A unique set of numbers or numbers and letters used to identify the digital item. |
-|Contributor|Historic Pittsburgh Partner that contributed the digital object. |
 
 
 

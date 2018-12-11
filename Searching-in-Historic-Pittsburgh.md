@@ -46,7 +46,8 @@ You can now use the filters on the left side of the page to narrow down the resu
 
 # Advanced Searching 
 
-If you have something specific you are looking for an advanced search might be the easiest way to find it. By clicking on the "Advanced Search" button next to the main search box on the top banner, you will be brought to 
+If you have something specific you are looking for an advanced search might be the easiest way to find it. By clicking on the "Advanced Search" button next to the main search box on the top banner, you will be brought to this page:
+
 
 Here is a list of fields that you can use in an advanced search: 
 

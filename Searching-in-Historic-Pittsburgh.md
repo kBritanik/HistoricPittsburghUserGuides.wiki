@@ -61,7 +61,15 @@ Here is a list of fields that you can use in an advanced search:
 |Identifier|A unique set of numbers or numbers and letters used to identify the digital item. |
 |Contributor|Historic Pittsburgh Partner that contributed the digital object. |
 
-I want to see photographs of the East Liberty Neighborhood from the 1920s. 
+You can choose to search just a single field or you and press the **+** button and search multiple fields. 
+
+If you are searching more than one field, you can choose between three search operators: **AND**, **OR**, and **NOT**
+AND will only return results that match both fields. 
+OR will return results where there is a match for either field.
+NOT will include results that match the first field, but will exclude the second.
+
+Here is a demonstration of searching for items related to the East Liberty neighborhood in the 1920s
+![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/AdvancedSearchInHP.gif?raw=true)
 
 # Searching Within a Collection
 

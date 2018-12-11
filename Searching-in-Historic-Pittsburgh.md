@@ -84,10 +84,15 @@ This will only return results for the collection you are browsing, but if at any
 
 Here is a demonstration of finding photographs of bridges in the [Allegheny Conference on Community Development Photographs](https://historicpittsburgh.org/collection/allegheny-conference-community-development-photographs) collection: 
 
-https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchInCollection.gif?raw=true
+![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchInCollection.gif?raw=true)
 
 
 **Tip\:** Not everything in Historic Pittsburgh is a part of a collection, so if you are only picking certain collections and then searching, you may be missing useful results. 
 
 # Search Tips
-If you are looking for a person try searching for their name in different ways "John Smith" 
+If you are looking for a person try searching for their name in different ways. Here's example searchers for Fred Rogers:
+
+* Fred Rogers
+* "Fred Rogers" 
+* "Rogers Fred" 
+* Rogers

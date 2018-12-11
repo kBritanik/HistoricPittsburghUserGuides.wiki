@@ -96,3 +96,4 @@ If you are looking for a person try searching for their name in different ways. 
 * "Fred Rogers" 
 * "Rogers Fred" 
 * Rogers
+* Frederick Rogers

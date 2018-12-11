@@ -44,11 +44,6 @@ You can now use the filters on the left side of the page to narrow down the resu
 | **Location** | The geographic region related to the original object. This could vary greatly by the type of object, it could be places such as county, city, or neighborhood.|Pennsylvania, Town of McCandless, Hill District|
 
 
-
-
-**
-
-
 # Advanced Searching 
 
 If you have something specific you are looking for an advanced search might be the easiest way to find it. By clicking on the "Advanced Search" button next to the main search box on the top banner, you will be brought to 

@@ -2,7 +2,7 @@
 
 The easiest way to discover items in Historic Pittsburgh is to type your search terms into the box on the top right corner of the Historic Pittsburgh banner. This search box will be visible from all pages within Historic Pittsburgh (unless you are viewing an object in full screen) and it will always complete a search across all objects. 
 
-Here is a demonstration of searching for items related to trolleys:
+Here is a demonstration of searching for pictures of trolleys:
 
 ![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchingInHP.gif?raw=true)
 
@@ -18,7 +18,7 @@ When you type search terms into the search box at the top of the page, Historic 
 
 If the object has typed text, like a book, newspaper, or magazine, it is also full-text searchable, meaning you will see results for all of the words in the document that are identified using Optical Character Recognition (OCR). This is only limited to typed text, handwritten documents cannot be automatically searched. 
 
-Click here to learn more about full text searching and OCR. 
+Click here to learn more about full text searching and OCR (coming soon). 
 
 
 # Narrowing Search Results 
@@ -26,7 +26,7 @@ Click here to learn more about full text searching and OCR.
 Since a basic search is looking for your search terms across many different fields, you will probably see a lot of results 
 in many different formats. You can then start to limit the results using the filters (or facets) on the left side of the page. 
 
-Tip: When all objects in your search have the same value in a field, you will no longer see that filter. For example, If all of the photographs were created by the **Pittsburgh City Photographer**, you will not see a **Creator** filter on the left side of the page. 
+**Tip\:** When all objects in your search have the same value in a field, you will no longer see that filter. For example, If all of the photographs were created by the **Pittsburgh City Photographer**, you will not see a **Creator** filter on the left side of the page. 
 
 You can now use the filters on the left side of the page to narrow down the results to the directory that you need. The two most useful filters for using city directories are Location and Date.
 
@@ -61,17 +61,33 @@ Here is a list of fields that you can use in an advanced search:
 |Identifier|A unique set of numbers or numbers and letters used to identify the digital item. |
 |Contributor|Historic Pittsburgh Partner that contributed the digital object. |
 
-You can choose to search just a single field or you and press the **+** button and search multiple fields. 
+You can choose to search just a single field or you and press the **\+** button and search multiple fields. 
 
 If you are searching more than one field, you can choose between three search operators: **AND**, **OR**, and **NOT**
-AND will only return results that match both fields. 
-OR will return results where there is a match for either field.
-NOT will include results that match the first field, but will exclude the second.
 
-Here is a demonstration of searching for items related to the East Liberty neighborhood in the 1920s
+* AND will only return results that match all fields. 
+* OR will return results where there is a match any of the selected fields.
+* NOT will include results that match the first field, but will exclude anything that matches the second field. 
+
+**Tip\:** It's usually best not to make your search too specific, because you may end up leaving out useful results. After you do an advanced search, you can still apply filters to narrow your results. 
+
+Here is a demonstration of searching for items related to the East Liberty neighborhood in the 1920s:
+
 ![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/AdvancedSearchInHP.gif?raw=true)
 
 # Searching Within a Collection
+Historic Pittsburgh has over 150 thematic collections that can be browsed individually. To view them, click on **Collection** from the Historic Pittsburgh Banner. They are listed alphabetically by the first word in the title and each one has a description of what is online and what is in the entire collection along with other useful information. 
+
+To search within a specific collection, click on the collection title you are interested in viewing. You will be brought to a page to view the collection description and the digitized items within the collection. Next, scroll down to the search box on left side of the page. This search box works exactly like the Advanced Search box. Most users will want to use the default value of searching "anywhere in record" so you simply type your search terms into the box and press the Search button below. 
+
+This will only return results for the collection you are browsing, but if at any time you use the search box at the top right side of the page, you will once again be searching all records and collections within Historic Pittsburgh. 
+
+Here is a demonstration of finding photographs of bridges in the [Allegheny Conference on Community Development Photographs](https://historicpittsburgh.org/collection/allegheny-conference-community-development-photographs) collection: 
+
+https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchInCollection.gif?raw=true
+
+
+**Tip\:** Not everything in Historic Pittsburgh is a part of a collection, so if you are only picking certain collections and then searching, you may be missing useful results. 
 
 # Search Tips
 If you are looking for a person try searching for their name in different ways "John Smith" 

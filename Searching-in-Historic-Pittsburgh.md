@@ -1,6 +1,6 @@
 # Basic Searching
 
-The easiest way to discover items in Historic Pittsburgh is to type your search terms into the box on the top right corner of the Historic Pittsburgh banner. This search box will be visible from all pages within Historic Pittsburgh (unless you are viewing an object in full screen) and it will always complete a search across all objects. 
+The easiest way to discover items in Historic Pittsburgh is to type your search terms into the box on the top right corner of the Historic Pittsburgh banner. This search box will be visible from all pages within Historic Pittsburgh (unless you are viewing an image or book in full screen mode) and it will always complete a search across all records in Historic Pittsburgh. 
 
 Here is a demonstration of searching for pictures of trolleys:
 
@@ -26,9 +26,15 @@ Click here to learn more about full text searching and OCR (coming soon).
 Since a basic search is looking for your search terms across many different fields, you will probably see a lot of results 
 in many different formats. You can then start to limit the results using the filters (or facets) on the left side of the page. 
 
+You can see what filters you have already selected by scrolling to the top of the page under the banner. In this example, we did a search of **"Liberty Avenue"** and then clicked on the filters **Image** under Type of Object and **Pittsburgh City Photographer** as the Creator. 
+
+![](https://raw.githubusercontent.com/kBritanik/HistoricPittsburghUserGuides/master/Facet_Results.JPG)
+
+If you'd like to remove a filter, click the **(x)** next to the one you would like to remove. The page with automatically refresh and show you the results without that filter. 
+
 **Tip\:** When all objects in your search have the same value in a field, you will no longer see that filter. For example, If all of the photographs were created by the **Pittsburgh City Photographer**, you will not see a **Creator** filter on the left side of the page. 
 
-You can now use the filters on the left side of the page to narrow down the results to the directory that you need. The two most useful filters for using city directories are Location and Date.
+Here's a list of the different filter types and what they mean: 
 
 | Field|Description|Examples| 
 |---------------|-------------|-------------|

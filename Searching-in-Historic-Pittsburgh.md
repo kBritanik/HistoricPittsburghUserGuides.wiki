@@ -98,8 +98,8 @@ Here is a demonstration of finding photographs of bridges in the [Allegheny Conf
 # Search Tips
 If you are looking for a person try searching for their name in different ways. Here's example searchers for Fred Rogers:
 
-* Fred Rogers
-* "Fred Rogers" 
-* "Rogers Fred" 
-* Rogers
-* Frederick Rogers
+* Fred Rogers: Searches for the words Fred and Rogers across all objects. Results where both words appear will show up first on the search results list. 
+* "Fred Rogers":  Searches for the exact phrase Fred Rogers, this will only return results where the word Fred appears first and the spelling is exactly the same. 
+* "Rogers Fred": This is the similar to the above search, but will only give results where Rogers appears first. 
+* Rogers: When researching proper names sometimes it is helpful to just browse by last name in case the person is listed by their initials or their first name is misspelled. 
+* Frederick Rogers: It is also useful to search for alternate spellings of proper names. 

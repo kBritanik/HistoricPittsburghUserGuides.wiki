@@ -95,7 +95,7 @@ Here is a demonstration of finding photographs of bridges in the [Allegheny Conf
 
 **Tip\:** Not everything in Historic Pittsburgh is a part of a collection, so if you are only picking certain collections and then searching, you may be missing useful results. 
 
-# Search Tips
+# Searching for Names and Addresses
 If you are looking for a person try searching for their name in different ways. Here's example searchers for Fred Rogers:
 
 * Fred Rogers: Searches for the words Fred and Rogers across all objects. Results where both words appear will show up first on the search results list. 
@@ -103,3 +103,12 @@ If you are looking for a person try searching for their name in different ways. 
 * "Rogers Fred": This is the similar to the above search, but will only give results where Rogers appears first. 
 * Rogers: When researching proper names sometimes it is helpful to just browse by last name in case the person is listed by their initials or their first name is misspelled. 
 * Frederick Rogers: It is also useful to search for alternate spellings of proper names. 
+
+Like with names, it's best to try several variation when looking for information about a specific address. Here's some example search terms looking for information on 7500 Thomas Boulevard:
+* 7500 Thomas Boulevard
+* "7500 Thomas Boulevard"
+* "7500 Thomas Blvd"
+* "7500 Thomas"
+* "Thomas Boulevard" and "Thomas Blvd" 
+
+**Note:** searchers are NOT case sensitive so searching Thomas Boulevard and thomas boulevard will return the same results.

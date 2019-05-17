@@ -105,10 +105,10 @@ If you are looking for a person try searching for their name in different ways. 
 * Frederick Rogers: It is also useful to search for alternate spellings of proper names. 
 
 Like with names, it's best to try several variation when looking for information about a specific address. Here's some example search terms looking for information on 7500 Thomas Boulevard:
-* 7500 Thomas Boulevard
-* "7500 Thomas Boulevard"
-* "7500 Thomas Blvd"
-* "7500 Thomas"
-* "Thomas Boulevard" and "Thomas Blvd" 
+* 7500 Thomas Boulevard : searching for the numbers 7500 (together) and the words Thomas and Boulevard across all objects. Search results that contain all these terms close together will show up earlier on the results list. 
+* "7500 Thomas Boulevard": Only searches for the exact phrase "7500 Thomas Boulevard" in that order. 
+* "7500 Thomas Blvd": Similar to the above search, but be sure to search for abbreviations of street names.
+* "7500 Thomas": Sometimes it is helpful to leave off the type of street to m
+* "Thomas Boulevard" and "Thomas Blvd" : This search will give you more than just the specific address you are looking for, however, not every record relating to the property you are searching will have an exact address assigned to it, so its is helpful to look at these records as well. 
 
 **Note:** searchers are NOT case sensitive so searching Thomas Boulevard and thomas boulevard will return the same results.

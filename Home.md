@@ -6,7 +6,7 @@ This is a collaborative space where Historic Pittsburgh Partners can review, add
 
 | Page  | Status|
 |---|---|
-| [Searching in Historic Pittsburgh](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Searching-in-Historic-Pittsburgh)   | In progress  |
+| [Searching in Historic Pittsburgh](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Searching-in-Historic-Pittsburgh)   | Content Added  |
 |[Searching Newspapers and Serials](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Searching-Newspapers-and-Serials) | In progress |
 | [Using City Directories in Historic Pittsburgh](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-City-Directories-in-Historic-Pittsburgh)  |Content added |
 |[Using Facets to Narrow Results](https://github.com/kBritanik/HistoricPittsburghUserGuides/wiki/Using-Facets-to-Narrow-Results)|In progress |

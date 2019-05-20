@@ -4,7 +4,7 @@ The easiest way to discover items in Historic Pittsburgh is to type your search 
 
 Here is a demonstration of searching for pictures of trolleys:
 
-![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchingInHP.gif?raw=true)
+![](https://github.com/kBritanik/HistoricPittsburghUserGuides/blob/master/SearchingInHP.mp4?raw=true)
 
 **Tip\:** if you are looking for an exact phrase, type your search terms in quotations marks. For example if you type **"Squirrel Hill"** into the search box, you will only see results where those two words appear next to each other. If you type **Squirrel Hill** without quotation marks, you'll see all results that contain the word Squirrel and Hill anywhere in the document. 
  

@@ -1,0 +1,1 @@
+Images from Historic Pittsburgh can be saved for material that is in the Public Domain or for personal, scholarly use. 

@@ -96,7 +96,7 @@ Here is a demonstration of finding photographs of bridges in the [Allegheny Conf
 **Tip\:** Not everything in Historic Pittsburgh is a part of a collection, so if you are only picking certain collections and then searching, you may be missing useful results. 
 
 # Searching for Names and Addresses
-If you are looking for a person try searching for their name in different ways. Here's example searchers for Fred Rogers:
+If you are looking for a person, for best results try typing their name in the search box at the top right corner of the page in different ways. Here are some examples of search variations for the name **Fred Rogers**:
 
 * **Fred Rogers**: Searches for the words Fred and Rogers across all objects. Results where both words appear will show up first on the search results list. 
 * **"Fred Rogers"**:  Searches for the exact phrase Fred Rogers, this will only return results where the word Fred appears first and the spelling is exactly the same. 
